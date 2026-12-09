@@ -2,7 +2,7 @@
 # 🚀 TaskFlow – Project Management System
 
 <p align="center">
-  A modern and responsive project management application designed to organize projects, manage tasks, and track productivity efficiently.
+  A modern and responsive project management application designed to organize projects, manage tasks, and track productivity efficiently..
 </p>
 
 <p align="center">
